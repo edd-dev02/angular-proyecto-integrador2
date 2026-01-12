@@ -1,1 +1,5 @@
-<p>list-task works!</p>
+<ul class="list-group">
+  <li class="list-group-item" *ngFor="let task of taskList">
+    {{ task.title }}
+  </li>
+</ul>

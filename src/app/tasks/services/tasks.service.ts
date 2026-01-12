@@ -5,7 +5,7 @@ import { v4 as uuid } from 'uuid'
 @Injectable({
   providedIn: 'root'
 })
-export class Tasks {
+export class TaskService {
 
   private taskList: Task[] = [
     {
