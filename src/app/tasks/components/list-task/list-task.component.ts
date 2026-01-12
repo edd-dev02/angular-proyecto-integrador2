@@ -18,4 +18,8 @@ export class ListTaskComponent {
     this.taskService.changeTaskStatus(taskId);
   }
 
+  deleteTask(taskId: string): void {
+    this.taskService.deleteTask(taskId);
+  }
+
 }

@@ -14,7 +14,7 @@
         }">{{ task.title }}</p>
       </label>
 
-      <button class="btn btn-danger options__button">X</button>
+      <button (click)="deleteTask(task.id)" class="btn btn-danger options__button">X</button>
     </div>
 
   </li>
