@@ -5,7 +5,7 @@
 
   <main>
 
-    <app-taks-add-task></app-taks-add-task>
+    <app-taks-add-task (onNewTask)="addTask($event)"></app-taks-add-task>
 
     <app-tasks-list-task [taskList]="tasks" ></app-tasks-list-task>
 

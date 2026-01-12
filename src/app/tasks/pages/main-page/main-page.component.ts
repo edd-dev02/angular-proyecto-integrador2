@@ -15,6 +15,10 @@ export class MainPageComponent {
     return [...this.taskService.allTasks];
   }
 
+  addTask(newTask: Task): void {
+    this.taskService.addTask(newTask);
+  }
+
 
 
 }

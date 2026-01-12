@@ -1,1 +1,14 @@
-<p>add-task works!</p>
+<h3>Agregar tarea</h3>
+<hr>
+
+<div class="form">
+  <form (ngSubmit)="emitTask()">
+
+    <div class="form__group d-flex">
+      <input class="form-control form__input" type="text" [(ngModel)]="newTask.title" name="title">
+
+      <button class="btn btn-success form__button" type="submit">Agregar</button>
+    </div>
+
+  </form>
+</div>

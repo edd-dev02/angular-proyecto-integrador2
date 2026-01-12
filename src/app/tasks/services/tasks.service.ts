@@ -66,10 +66,6 @@ export class TaskService {
 
     this.taskList[taskIndex].completed = true;
 
-
-
   }
-
-
 
 }
