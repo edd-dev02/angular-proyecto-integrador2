@@ -2,11 +2,16 @@
 <hr>
 
 <ul class="list-group">
+
   <li class="list-group-item" *ngFor="let task of taskList">
     <div class="d-flex justify-content-between task__options">
       <label class="task__group options__label">
-        <input class="task__check" type="checkbox" name="checkStatus">
-        <p class="task__title">{{ task.title }}</p>
+        <input (change)="changeTaskStatus(task.id)" [checked]="task.completed" class="task__check" type="checkbox" name="checkStatus">
+        <p
+        class="task__title"
+        [ngClass]="{
+          'task__completed': task.completed
+        }">{{ task.title }}</p>
       </label>
 
       <button class="btn btn-danger options__button">X</button>
